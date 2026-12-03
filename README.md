@@ -4,7 +4,7 @@
 A UK online gift shop wants to know which products, countries, months and customers drive its sales.
 
 ## Data
-- Source: Online Retail II (UCI / Kaggle)
+- Source: [Online Retail II (UCI / Kaggle)](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci)
 - About 1 million rows, Dec 2009 to Dec 2011
 - Columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country
 
