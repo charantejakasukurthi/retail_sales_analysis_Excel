@@ -29,4 +29,4 @@ A UK online gift shop wants to know which products, countries, months and custom
 ![Dashboard](Dashboard.png)
 
 ## Tools
-Excel: formulas (IF, OR), pivot tables, pivot charts, slicers, timeline
+Excel: formulas (IF, OR), pivot tables, pivot charts, slicers.
